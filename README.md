@@ -1,21 +1,33 @@
-# Elvis García
+<h1 align="center">Elvis García</h1>
 
-**Estudiante de Ingeniería en Ciencias de la Computación · Desarrollo Full Stack e infraestructura IT**
+<p align="center"><strong>Computer Science Student · Full-Stack Development · IT Infrastructure</strong></p>
+<p align="center">Quito, Ecuador · <a href="https://elvisgarcia-web.vercel.app">Portfolio</a> · <a href="https://www.linkedin.com/in/elvis-garc%C3%ADa-0a0068188/">LinkedIn</a></p>
 
-Quito, Ecuador · [Portafolio](https://elvisgarcia-web.vercel.app) · [LinkedIn](https://www.linkedin.com/in/elvis-garc%C3%ADa-0a0068188/)
+---
 
-Me interesa construir soluciones tecnológicas útiles y fáciles de mantener. En este perfil comparto proyectos académicos y personales de desarrollo web, software e infraestructura.
+## Sobre mí
+
+Estudio Ingeniería en Ciencias de la Computación y desarrollo proyectos de software con enfoque práctico. Me interesan las aplicaciones web, las herramientas de escritorio y la infraestructura que permite que los sistemas funcionen de forma confiable.
 
 ## Proyectos destacados
 
-- **[Sistema de termografía médica](https://github.com/P1RULA1S/Proyect_Clinica)** — Aplicación de escritorio offline-first para gestionar historias clínicas, visualizar cámaras térmicas y generar informes PDF.
-- **[Portafolio web](https://github.com/P1RULA1S/ElvisGarcia-web)** — Sitio responsive construido con JavaScript y Vite para presentar mi experiencia y proyectos.
+| Proyecto | Qué resuelve | Tecnologías |
+| --- | --- | --- |
+| [Sistema de termografía médica](https://github.com/P1RULA1S/Proyect_Clinica) | Aplicación de escritorio offline-first para gestionar historias clínicas, visualizar imágenes térmicas y generar informes PDF. | Python · PySide6 · OpenCV · SQLAlchemy |
+| [Bazar Luiggi](https://github.com/P1RULA1S/Proyecto_Final) | Sitio de papelería con catálogo de productos, pedidos y herramientas para administración. | JavaScript · Node.js · Express · SQLite |
+| [Gestión de campeonatos](https://github.com/P1RULA1S/ProyectFullStack) | Aplicación web para crear y gestionar campeonatos con frontend y API independientes. | Angular · Node.js · Express · MongoDB |
+| [Portafolio web](https://github.com/P1RULA1S/ElvisGarcia-web) | Portafolio responsive con información profesional y proyectos. | JavaScript · Vite · CSS |
 
 ## Tecnologías
 
-JavaScript · Python · Java · React · Node.js · PostgreSQL · MySQL · Linux · Docker · AWS
+**Desarrollo:** JavaScript, TypeScript, Python, Java, C++  
+**Frontend y backend:** React, Angular, Node.js, Express  
+**Datos e infraestructura:** PostgreSQL, MySQL, MongoDB, Linux, Docker, AWS
 
-## Contacto
+## Comunidad
 
-- [LinkedIn](https://www.linkedin.com/in/elvis-garc%C3%ADa-0a0068188/)
-- [Portafolio](https://elvisgarcia-web.vercel.app)
+Miembro IEEE. En 2024 participé en roles de liderazgo estudiantil en IEEE Computer Society e IEEE Women in Engineering de UPS Quito.
+
+---
+
+<p align="center"><a href="https://elvisgarcia-web.vercel.app">Portafolio</a> · <a href="https://www.linkedin.com/in/elvis-garc%C3%ADa-0a0068188/">LinkedIn</a> · <a href="https://github.com/P1RULA1S">GitHub</a></p>
