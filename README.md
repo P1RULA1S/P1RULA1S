@@ -1,9 +1,8 @@
-<h1 align="center">Elvis García</h1>
+<p align="center">
+  <img src="./assets/profile-banner.svg" alt="Elvis García — Computer Science Student, Full-Stack Development and IT Infrastructure" width="100%" />
+</p>
 
-<p align="center"><strong>Computer Science Student · Full-Stack Development · IT Infrastructure</strong></p>
-<p align="center">Quito, Ecuador · <a href="https://elvisgarcia-web.vercel.app">Portfolio</a> · <a href="https://www.linkedin.com/in/elvis-garc%C3%ADa-0a0068188/">LinkedIn</a></p>
-
----
+<p align="center"><a href="https://elvisgarcia-web.vercel.app">Portfolio</a> · Quito, Ecuador · <a href="https://www.linkedin.com/in/elvis-garc%C3%ADa-0a0068188/">LinkedIn</a></p>
 
 ## Sobre mí
 
